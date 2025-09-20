@@ -1,11 +1,26 @@
-/*
- * Regla CSS para la etiqueta <body>
- */
 body {
     font-family: Arial, sans-serif;
     font-size: 16px;
     margin: 0;
     line-height: 1.6;
+}
+
+/* Estilo para el enlace de "saltar al contenido" para que sea accesible */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+.skip-link:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    z-index: 999;
 }
 
 /*
@@ -23,6 +38,8 @@ header {
 nav {
     background-color: #444;
     padding: 0.5rem 0;
+    display: inline-block;
+    width: 80%;
 }
 
 /*
@@ -31,7 +48,7 @@ nav {
 main {
     background-color: #f4f4f4;
     padding: 2rem;
-    min-height: calc(100vh - 150px); /* Ajuste para que el footer se mantenga abajo */
+    min-height: calc(100vh - 150px);
 }
 
 /*
@@ -47,27 +64,14 @@ footer {
     width: 100%;
 }
 
-/*
- * Regla CSS para la etiqueta <li>
- */
-li {
-    display: inline-block;
-    width: 100px;
-    text-align: center;
-}
-
-/*
- * Regla CSS para la etiqueta <h1>
- */
+/* Regla CSS para la etiqueta <h1> */
 h1 {
     text-align: center;
     font-family: "Georgia", serif;
     color: #006400; /* Verde oscuro */
 }
 
-/*
- * Regla CSS para la etiqueta <p>
- */
+/* Regla CSS para la etiqueta <p> */
 p {
     line-height: 1.8;
 }
@@ -89,4 +93,40 @@ nav a {
 
 nav a:hover {
     background-color: #575757;
+}
+
+/* Comentar el estilo existente para el elemento li */
+/*
+li {
+    display: inline-block;
+    width: 100px;
+    text-align: center;
+}
+*/
+
+/* Utilizar un selector descendente para dar estilo solo a la imagen en el elemento nav */
+nav img {
+    width: 10%;
+}
+
+/* Estilizar la clase grid para utilizar una rejilla de dos columnas */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    gap: 20px;
+}
+
+/* Usar un selector descendente para dar estilo solo a las imágenes de la clase grid */
+.grid img {
+    width: 100%;
+}
+
+/* Estilizar la clase flex para utilizar flexbox */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
