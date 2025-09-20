@@ -1,0 +1,92 @@
+/*
+ * Regla CSS para la etiqueta <body>
+ */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/*
+ * Regla CSS para la etiqueta <header>
+ */
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 0;
+}
+
+/*
+ * Regla CSS para la etiqueta <nav>
+ */
+nav {
+    background-color: #444;
+    padding: 0.5rem 0;
+}
+
+/*
+ * Regla CSS para la etiqueta <main>
+ */
+main {
+    background-color: #f4f4f4;
+    padding: 2rem;
+    min-height: calc(100vh - 150px); /* Ajuste para que el footer se mantenga abajo */
+}
+
+/*
+ * Regla CSS para la etiqueta <footer>
+ */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/*
+ * Regla CSS para la etiqueta <li>
+ */
+li {
+    display: inline-block;
+    width: 100px;
+    text-align: center;
+}
+
+/*
+ * Regla CSS para la etiqueta <h1>
+ */
+h1 {
+    text-align: center;
+    font-family: "Georgia", serif;
+    color: #006400; /* Verde oscuro */
+}
+
+/*
+ * Regla CSS para la etiqueta <p>
+ */
+p {
+    line-height: 1.8;
+}
+
+/* Estilos adicionales para mejorar la estética */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #575757;
+}
